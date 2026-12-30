@@ -1,0 +1,21 @@
+import random
+
+def dice_experiment():
+    # defining our dices as lists
+    dices = ['4' , '5' , '6']
+
+    #"flipping" the dice randomly
+    result = random.choice(dices)
+
+    #Finding the probability
+    pro = dices.count('6')/len(dices)
+    print("Probability of Picking 6 is:",pro)
+
+    #Checking if 6 was picked
+    if result == '6'
+       return '6 was picked'
+    else :
+         return 'better luck next time'
+
+res = dice_experiment()
+print(res)
